@@ -1,0 +1,11 @@
+```python
+import random
+
+# Generate a random list of numbers
+numbers = [random.randint(1, 100) for _ in range(10)]
+
+# Find the maximum number in the list
+max_number = max(numbers)
+
+print(f"The maximum number in the list is: {max_number}")
+```
